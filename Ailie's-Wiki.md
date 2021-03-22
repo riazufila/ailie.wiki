@@ -4,24 +4,22 @@ Ailie allows users to simulate summons like in the game, Guardian Tales. The sum
 
 ## How to use
 
-Ailie reacts to commands that starts with `ailie;` prefix. A list of commands can be listed by typing `ailie;help`, which further can be checked by `ailie;help <command>`.
+Ailie reacts to commands that starts with `ailie;` or `a;` prefix. A list of commands can be listed by typing `ailie;help`, which further can be checked by `ailie;help <command>`.
 
 ### Basic Commands
 
-`ailie;pickup.info` - Checks the current heroes on Pick Up Banner.
+`ailie;banner` - Checks the current heroes on Pick Up Banner.
 
-`ailie;summon.hero.pickup marina 10` - Summons ten heroes on the Marina Pick Up Banner.
+`ailie;summon hero 10 marina` - Summons ten heroes on the Marina Pick Up Banner.
 
-`ailie;summon.equipment.pickup armada 10` - Summons ten equipments on the Armada Pick Up Banner.
+`ailie;summon equipment 10 armada` - Summons ten equipments on the Armada Pick Up Banner.
 
-`ailie;summon.hero 10` - Summons ten heroes on the Non Pick Up Banner.
+`ailie;summon hero 10` - Summons ten heroes on the Non Pick Up Banner.
 
-`ailie;summon.equipment 10` - Summons ten equipment on the Non Pick Up Banner.
+`ailie;summon equipment 10` - Summons ten equipment on the Non Pick Up Banner.
 
 ### Aliases
 
-The command `ailie;summon.hero.pickup marina 10` can be written as `a;shp marina 10` , `a;s.h.p marina 10` , `a;summonheropickup marina 10`, `a;summon.hero.pickup marina 10`, `ailie;shp marina 10`, `ailie;s.h.p marina 10`, and `ailie;summonheropickup marina 10`.
+The command `ailie;summon hero 10 marina` can be written as `a;s h 10 marina` .
 
-The command `ailie;summon.hero 10` can be written as `a;sh 10` , `a;s.h 10` , `a;summonhero 10`, `a;summon.hero 10`, `ailie;sh 10`, `ailie;s.h 10`, and `ailie;summonhero 10`.
-
-The same rules can be applied to other commands as well.
+The command `ailie;summon equipment 10 armada` can be written as `a;s e 10 armada` .
